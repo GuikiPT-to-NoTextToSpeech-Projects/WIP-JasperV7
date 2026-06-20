@@ -1,0 +1,1 @@
+ALTER TABLE "support_tags" ADD COLUMN "message_data" jsonb;

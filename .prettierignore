@@ -1,0 +1,6 @@
+dist/
+.next/
+apps/dashboard/.next/
+node_modules/
+.yarn/
+examples/*/dist/

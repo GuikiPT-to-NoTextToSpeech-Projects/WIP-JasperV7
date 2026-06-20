@@ -1,0 +1,16 @@
+import { defineConfig } from 'drizzle-kit';
+import { setup } from '@skyra/env-utilities';
+import { join } from 'path';
+
+setup({ path: join(process.cwd(), 'src', '.env') });
+
+export default defineConfig({
+	dialect: 'postgresql',
+	schema: './src/lib/database/schema.ts',
+	out: './drizzle',
+	dbCredentials: {
+		url: process.env.DATABASE_URL ?? ''
+	},
+	strict: true,
+	verbose: true
+});

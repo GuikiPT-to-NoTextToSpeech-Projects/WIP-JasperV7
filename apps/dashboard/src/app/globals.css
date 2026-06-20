@@ -1,0 +1,78 @@
+@import 'tailwindcss';
+
+:root {
+	--jasper-orange: #f3a545;
+	--jasper-orange-strong: #ffbf6a;
+	--jasper-cream: #fff3da;
+	--jasper-ink: #07111f;
+	--jasper-night: #07111a;
+	--jasper-night-soft: #0c1827;
+	--jasper-panel: rgba(7, 17, 31, 0.78);
+	--jasper-panel-strong: rgba(10, 21, 37, 0.92);
+	--jasper-panel-muted: rgba(10, 20, 34, 0.62);
+	--jasper-border: rgba(176, 203, 255, 0.14);
+	--jasper-border-strong: rgba(255, 255, 255, 0.12);
+	color-scheme: dark;
+}
+
+* {
+	box-sizing: border-box;
+}
+
+html,
+body {
+	min-height: 100%;
+}
+
+body {
+	margin: 0;
+	background-color: var(--jasper-night);
+	background-image:
+		radial-gradient(circle at top left, rgba(243, 165, 69, 0.2), transparent 32%),
+		radial-gradient(circle at top right, rgba(85, 169, 255, 0.14), transparent 28%),
+		linear-gradient(180deg, rgba(255, 191, 106, 0.08), transparent 18%), linear-gradient(180deg, #07111a 0%, #040a12 100%);
+	color: #f5f7fb;
+	font-family: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+	line-height: 1.5;
+	text-rendering: optimizeLegibility;
+}
+
+a {
+	color: inherit;
+	text-decoration: none;
+}
+
+::selection {
+	background: rgba(243, 165, 69, 0.28);
+	color: white;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+	font-family: var(--font-display), var(--font-sans), sans-serif;
+	letter-spacing: 0;
+}
+
+button,
+input,
+select,
+textarea {
+	font: inherit;
+}
+
+body::before {
+	content: '';
+	position: fixed;
+	inset: 0;
+	pointer-events: none;
+	background-image:
+		linear-gradient(rgba(255, 255, 255, 0.015) 1px, transparent 1px), linear-gradient(90deg, rgba(255, 255, 255, 0.015) 1px, transparent 1px);
+	background-size: 32px 32px;
+	mask-image: radial-gradient(circle at center, black, transparent 82%);
+	opacity: 0.25;
+	z-index: -1;
+}
